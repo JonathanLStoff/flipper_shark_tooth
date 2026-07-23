@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "flipper-shark-tooth"
+version = "0.1.0"
+description = "Flipper Zero BT Spy build environment"
+authors = []
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.8"
+ufbt   = "^0.2.6"
+
+[build-system]
+requires      = ["poetry-core>=2.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,12 @@
+App(
+    appid="bt_spy",
+    name="BT Spy",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="bt_spy_app",
+    requires=["gui", "bt", "storage"],
+    stack_size=4 * 1024,
+    order=10,
+    fap_category="Bluetooth",
+    fap_description="BLE device scanner and emulator - scan, clone MAC, capture GATT packets",
+    fap_version=(1, 0),
+)

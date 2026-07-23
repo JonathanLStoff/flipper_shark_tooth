@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find C:/Users/legoc/AppData/Local/Arduino15/packages/esp32/hardware/esp32/3.3.8/tools/esp32-arduino-libs -name sdkconfig -path *esp32s3*)",
+      "Bash(L=\"C:/Users/legoc/AppData/Local/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.8\"; echo \"=== bluedroid libs ===\"; find \"$L\" -iname '*bluedroid*' 2>/dev/null | head; find \"$L\" -iname '*libbt*' 2>/dev/null | head; echo \"=== nimble libs ===\"; find \"$L\" -iname '*nimble*' 2>/dev/null | head; echo \"=== flags.txt BT libs referenced ===\"; find \"$L\" -name 'flags' -o -name '*.txt' 2>/dev/null | head)",
+      "Read(//c/Users/legoc/AppData/Local/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.8/**)",
+      "Bash(P=\"C:/Users/legoc/AppData/Local/Arduino15/packages/esp32/tools\"; find \"$P\" -iname 'xtensa-esp32s3-elf-nm*' 2>/dev/null | head; echo \"=== gcc dirs ===\"; ls \"$P\" | head -20)",
+      "Read(//c/Users/legoc/AppData/Local/Arduino15/packages/esp32/tools/**)",
+      "Bash(C:/Users/legoc/AppData/Local/Arduino15/packages/esp32/tools/esp-x32/2601/bin/xtensa-esp32s3-elf-nm.exe C:/Users/legoc/AppData/Local/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.8/lib/libbt.a)",
+      "Bash(python3 scripts/gen_oui_csv.py mac-address-vendor-database/data/raw/ma-l.csv /tmp/oui_test.csv)"
+    ]
+  }
+}
